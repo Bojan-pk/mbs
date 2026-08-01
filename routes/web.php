@@ -14,6 +14,6 @@ Route::view('profile', 'profile')
 
 Route::livewire('/post/create', 'pages::post.create')
     ->middleware('auth')
-    ->name('post.create');
+    -> name('post.create');
 
 require __DIR__.'/auth.php';
