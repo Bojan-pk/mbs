@@ -1,9 +1,9 @@
 ---
 deployment:
   tasks:
-    - /bin/mkdir -p /home/mapetsof/mbs/bootstrap/cache /home/mapetsof/mbs/storage/framework/cache/data /home/mapetsof/mbs/storage/framework/sessions /home/mapetsof/mbs/storage/framework/views /home/mapetsof/mbs/storage/logs
-    - /bin/chmod -R u+rwX /home/mapetsof/mbs/bootstrap/cache /home/mapetsof/mbs/storage
-    - cd /home/mapetsof/mbs && /usr/local/bin/composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader
-    - cd /home/mapetsof/mbs && /usr/local/bin/php artisan migrate --force
-    - cd /home/mapetsof/mbs && if [ ! -L public/storage ]; then /usr/local/bin/php artisan storage:link; fi
-    - cd /home/mapetsof/mbs && /usr/local/bin/php artisan optimize
+    - /bin/mkdir -p /home/mapetsof/mbs.mapetsoft.rs/bootstrap/cache /home/mapetsof/mbs.mapetsoft.rs/storage/framework/cache/data /home/mapetsof/mbs.mapetsoft.rs/storage/framework/sessions /home/mapetsof/mbs.mapetsoft.rs/storage/framework/views /home/mapetsof/mbs.mapetsoft.rs/storage/logs
+    - /bin/chmod -R u+rwX /home/mapetsof/mbs.mapetsoft.rs/bootstrap/cache /home/mapetsof/mbs.mapetsoft.rs/storage
+    - cd /home/mapetsof/mbs.mapetsoft.rs && /usr/local/bin/composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader
+    - cd /home/mapetsof/mbs.mapetsoft.rs && /usr/local/bin/php artisan migrate --force
+    - cd /home/mapetsof/mbs.mapetsoft.rs && if [ ! -L public/storage ]; then /usr/local/bin/php artisan storage:link; fi
+    - cd /home/mapetsof/mbs.mapetsoft.rs && /usr/local/bin/php artisan optimize
